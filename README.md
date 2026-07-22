@@ -1,6 +1,7 @@
 # 💫 About Me:
-B.Tech in Computer Science & Engineering | Generative AI Data Analyst | Specialized in Data Exploration, Visualization & Predictive Modeling
-
+I look at data the same way an investigator looks at a crime scene—there is always a hidden story waiting to be uncovered, and the answers are usually buried in the details.
+My approach to analytics isn't just about writing cleaner code or building prettier charts; it’s about answering the "why" behind the numbers. I enjoy taking chaotic, unorganized datasets, finding the underlying patterns, and translating them into simple, strategic narratives that anyone can understand. Whether it’s decoding a complex logic puzzle in Python or structuring data to find a hidden trend, I'm driven by the satisfaction of turning raw confusion into total clarity.
+I’m always looking to connect with fellow problem-solvers, data enthusiasts, and tech professionals who love digging deep into data and building smart solutions.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/tharun96/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:utharun515@gmail.com) 
