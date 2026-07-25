@@ -17,6 +17,3 @@ I’m always looking to connect with fellow problem-solvers, data enthusiasts, a
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
